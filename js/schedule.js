@@ -15,23 +15,39 @@
 
 const SCHEDULE = {
 
-  weekLabel: "Dec 5 & 6, 2026",
+  weekLabel: "Dec 12 & 13, 2026",
 
   saturday: [
     {
-      time:    "6:00 – 9:00 AM PST",
-      timeIST: "7:00 – 10:00 PM IST",
+      time:    "6:30 – 7:00 AM PST",
+      timeIST: "8:00 – 8:30 PM IST",
+      subject: "Meditation",
+      teacher: "TBD",
+      year:    "both",
+    },
+    {
+      time:    "8:00 – 9:30 AM PST",
+      timeIST: "9:30 – 11:00 PM IST",
       subject: "ANLM",
       teacher: "Prof. Karthikeyan",
       year:    "1",
-      note:    "No exercise / meditation sessions this weekend",
     },
     {
-      time:    "6:00 – 7:30 AM PST",
-      timeIST: "7:00 – 8:30 PM IST",
+      time:    "7:30 – 9:00 AM PST",
+      timeIST: "9:00 – 10:30 PM IST",
       subject: "SOD",
-      teacher: "Prof. Karthik Kaveriselvan",
+      teacher: "Prof. Raj Sarangapani",
       year:    "2",
+    },
+  ],
+
+  sunday: [
+    {
+      time:    "6:30 – 7:00 AM PST",
+      timeIST: "8:00 – 8:30 PM IST",
+      subject: "Meditation",
+      teacher: "Prof. Jai",
+      year:    "both",
     },
     {
       time:    "7:30 – 9:00 AM PST",
@@ -48,8 +64,6 @@ const SCHEDULE = {
       year:    "2",
     },
   ],
-
-  sunday: [],
 
 };
 
