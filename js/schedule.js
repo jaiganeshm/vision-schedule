@@ -22,7 +22,7 @@ const SCHEDULE = {
       time:    "6:30 – 7:00 AM PST",
       timeIST: "8:00 – 8:30 PM IST",
       subject: "Meditation",
-      teacher: "TBD",
+      teacher: "Prof. Veera",
       year:    "both",
     },
     {
