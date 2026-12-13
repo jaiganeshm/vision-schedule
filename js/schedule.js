@@ -46,8 +46,9 @@ const SCHEDULE = {
       time:    "6:30 – 7:00 AM PST",
       timeIST: "8:00 – 8:30 PM IST",
       subject: "Meditation",
-      teacher: "Prof. Jai",
+      teacher: "Classes Cancelled",
       year:    "both",
+      note:    "Sunday morning meditation is cancelled this week",
     },
     {
       time:    "7:30 – 9:00 AM PST",
