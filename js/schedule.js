@@ -15,7 +15,7 @@
 
 const SCHEDULE = {
 
-  weekLabel: "Dec 12 & 13, 2026",
+  weekLabel: "Dec 19 & 20, 2026",
 
   saturday: [
     {
@@ -32,13 +32,6 @@ const SCHEDULE = {
       teacher: "Prof. Karthikeyan",
       year:    "1",
     },
-    {
-      time:    "7:30 – 9:00 AM PST",
-      timeIST: "9:00 – 10:30 PM IST",
-      subject: "SOD",
-      teacher: "Prof. Raj Sarangapani",
-      year:    "2",
-    },
   ],
 
   sunday: [
@@ -46,9 +39,8 @@ const SCHEDULE = {
       time:    "6:30 – 7:00 AM PST",
       timeIST: "8:00 – 8:30 PM IST",
       subject: "Meditation",
-      teacher: "Classes Cancelled",
+      teacher: "Prof. Jai",
       year:    "both",
-      note:    "Sunday morning meditation is cancelled this week",
     },
     {
       time:    "7:30 – 9:00 AM PST",
