@@ -19,13 +19,6 @@ const SCHEDULE = {
 
   saturday: [
     {
-      time:    "6:30 – 7:00 AM PST",
-      timeIST: "8:00 – 8:30 PM IST",
-      subject: "Meditation",
-      teacher: "Prof. Veera",
-      year:    "both",
-    },
-    {
       time:    "8:00 – 9:30 AM PST",
       timeIST: "9:30 – 11:00 PM IST",
       subject: "ANLM",
