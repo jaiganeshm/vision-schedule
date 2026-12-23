@@ -287,6 +287,16 @@ nav {
   padding: 1rem 0;
 }
 
+.announcement {
+  text-align: center;
+  padding: 2.5rem 1.5rem;
+  border: 1px solid var(--both-bg);
+  border-radius: 14px;
+  background: var(--both-bg);
+}
+.announcement h2 { margin: 0 0 0.6rem; color: var(--both-color); font-size: 1.4rem; }
+.announcement p  { margin: 0; color: var(--muted); font-size: 1rem; }
+
 /* ── LEGEND ─────────────────────────────────────────────── */
 .legend {
   display: flex;

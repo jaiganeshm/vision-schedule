@@ -15,41 +15,17 @@
 
 const SCHEDULE = {
 
-  weekLabel: "Dec 19 & 20, 2026",
+  weekLabel: "Winter Break · Term 2 starts Jan 9, 2027",
 
-  saturday: [
-    {
-      time:    "8:00 – 9:30 AM PST",
-      timeIST: "9:30 – 11:00 PM IST",
-      subject: "ANLM",
-      teacher: "Prof. Karthikeyan",
-      year:    "1",
-    },
-  ],
+  // When set, replaces the Saturday/Sunday tables with an announcement.
+  announcement: {
+    title: "Term 2 starts Saturday, Jan 9, 2027",
+    text:  "Winter break: Dec 25 – Jan 3. No classes until Term 2 begins. More details to follow soon.",
+  },
 
-  sunday: [
-    {
-      time:    "6:30 – 7:00 AM PST",
-      timeIST: "8:00 – 8:30 PM IST",
-      subject: "Meditation",
-      teacher: "Prof. Jai",
-      year:    "both",
-    },
-    {
-      time:    "7:30 – 9:00 AM PST",
-      timeIST: "9:00 – 10:30 PM IST",
-      subject: "PH",
-      teacher: "Prof. Meena",
-      year:    "1",
-    },
-    {
-      time:    "7:30 – 9:00 AM PST",
-      timeIST: "9:00 – 10:30 PM IST",
-      subject: "WCL",
-      teacher: "Prof. Dhanasekar",
-      year:    "2",
-    },
-  ],
+  saturday: [],
+
+  sunday: [],
 
 };
 
@@ -94,6 +70,16 @@ const SCHEDULE = {
   }
 
   function renderAll(filter) {
+    if (SCHEDULE.announcement) {
+      const a = SCHEDULE.announcement;
+      document.getElementById("sat-container").innerHTML =
+        `<div class="announcement fade-in"><h2>${a.title}</h2><p>${a.text}</p></div>`;
+      document.getElementById("sun-container").innerHTML = "";
+      requestAnimationFrame(() => {
+        document.querySelectorAll(".fade-in").forEach(el => el.classList.add("visible"));
+      });
+      return;
+    }
     renderDay("Saturday", SCHEDULE.saturday, filter, "sat-container");
     renderDay("Sunday",   SCHEDULE.sunday,   filter, "sun-container");
 
